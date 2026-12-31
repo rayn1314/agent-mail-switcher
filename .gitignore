@@ -1,0 +1,7 @@
+node_modules/
+*.log
+*.reg
+.agently-m/
+.slotmail/
+Thumbs.db
+.DS_Store
